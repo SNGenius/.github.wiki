@@ -8,6 +8,12 @@ Nous utilisons NextJs pour la partie frontend
 Nous suivons le guide de style React/JSX d’Airbnb :
 [Airbnb-React-Guide-Style](https://airbnb.io/javascript/react)
 
+## NestJS (NodeJs Framework)
+Nous utilisons NestJs pour la partie backend
+### Architecture 
+Nous privilègions le **clean architecture**
+
+Voici la démarche que nous adoptons avec NestJs : [NestJs Clean Architecture](https://betterprogramming.pub/clean-node-js-architecture-with-nestjs-and-typescript-34b9398d790f) 
 # Guides et procédures
 
 ## Cycle de dévelopement
