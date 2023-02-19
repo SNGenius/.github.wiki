@@ -13,7 +13,7 @@ Nous utilisons NestJs pour la partie backend
 ### Architecture 
 Nous privilègions le **clean architecture**
 
-Voici la démarche que nous adoptons avec NestJs : [NestJs Clean Architecture](https://betterprogramming.pub/clean-node-js-architecture-with-nestjs-and-typescript-34b9398d790f) 
+Voici la démarche que nous adoptons avec NestJs : [NestJs Clean Architecture](https://betterprogramming.pub/clean-node-js-architecture-with-nestjs-and-typescript-34b9398d790f) `| [Video](https://youtu.be/jjczRbgHvVg)
 # Guides et procédures
 
 ## Cycle de dévelopement
