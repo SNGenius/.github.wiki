@@ -6,7 +6,7 @@ Tout ce qui touche à l’ingénierie : processus, bonnes pratiques, configurati
 Nous utilisons NextJs pour la partie frontend
 ### Style Guide
 Nous suivons le guide de style React/JSX d’Airbnb :
-[Airbnb-Guide-Style](https://github.com/airbnb/javascript/tree/master/react)
+[Airbnb-Guide-Style](https://airbnb.io/javascript/react)
 
 # Guides et procédures
 
